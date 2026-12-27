@@ -1,0 +1,161 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "reproduce PyTorch #198694 mechanism on 2 pinned CPU PyTorch releases (2 successful loads with incorrect raw slot ownership).",
+      "id": "S1",
+      "observed": {
+        "incorrect_raw_slot_ownership_slots_by_release": {
+          "2.10.0+cpu": 4,
+          "2.9.1+cpu": 4
+        },
+        "pinned_releases": [
+          "2.9.1+cpu",
+          "2.10.0+cpu"
+        ],
+        "reported_successful_loads": 2,
+        "reported_successful_wrong_loads": 2,
+        "successful_loads_with_incorrect_raw_slot_ownership": 2,
+        "verified_pins": [
+          "2.10.0+cpu",
+          "2.9.1+cpu"
+        ]
+      },
+      "passed": true,
+      "threshold": "2 pinned CPU PyTorch releases (2.9.1+cpu, 2.10.0+cpu), each with a successful load with incorrect raw slot ownership"
+    },
+    {
+      "description": "360 layouts across 3 optimizers: exactly 180 unsafe, 120 safe, 60 ambiguous.",
+      "id": "S2",
+      "observed": {
+        "counts": {
+          "ambiguous": 60,
+          "safe": 120,
+          "unsafe": 180
+        },
+        "counts_by_optimizer": {
+          "Adam": 120,
+          "AdamW": 120,
+          "SGD": 120
+        },
+        "optimizers": [
+          "Adam",
+          "AdamW",
+          "SGD"
+        ],
+        "total_cases": 360
+      },
+      "passed": true,
+      "threshold": "total=360, unsafe=180, safe=120, ambiguous=60 across Adam, AdamW, SGD"
+    },
+    {
+      "description": "unsafe_detected=180, safe_flagged=0, ambiguous_abstained=60.",
+      "id": "S3",
+      "observed": {
+        "ambiguous_abstained": 60,
+        "cases_evaluated": 360,
+        "current_cases_sha256": "e628fdfe128b07c069a259fc9dd2098ec7ed8df805a8a74ced1e8fddd08db28f",
+        "evidence_fresh": true,
+        "input_cases_sha256": "e628fdfe128b07c069a259fc9dd2098ec7ed8df805a8a74ced1e8fddd08db28f",
+        "reported": {
+          "ambiguous_abstained": 60,
+          "safe_flagged": 0,
+          "unsafe_detected": 180
+        },
+        "safe_flagged": 0,
+        "unsafe_detected": 180
+      },
+      "passed": true,
+      "threshold": "unsafe_detected=180, safe_flagged=0, ambiguous_abstained=60 on fresh cases.json"
+    },
+    {
+      "description": ">=120 unambiguous repairs with exact synthetic slot-to-owner equality after native load_state_dict.",
+      "id": "S4",
+      "observed": {
+        "current_cases_sha256": "e628fdfe128b07c069a259fc9dd2098ec7ed8df805a8a74ced1e8fddd08db28f",
+        "details_count": 180,
+        "evidence_fresh": true,
+        "exact_slot_owner_equality_repairs": 180,
+        "input_cases_sha256": "e628fdfe128b07c069a259fc9dd2098ec7ed8df805a8a74ced1e8fddd08db28f",
+        "repair_attempts": 180,
+        "reported_verified_unambiguous_repairs": 180,
+        "torch_version": "2.9.1+cpu",
+        "verified_unambiguous_repairs": 180
+      },
+      "passed": true,
+      "threshold": ">=120 verified repairs with exact synthetic slot-to-owner equality after native load_state_dict"
+    },
+    {
+      "description": "100,000-parameter-record benchmark <=10 s and <=512 MiB additional RSS.",
+      "id": "S5",
+      "observed": {
+        "additional_rss_mib": 337.18,
+        "elapsed_seconds": 0.912049,
+        "misassigned_slot_count": 4,
+        "parameter_records": 100000,
+        "peak_rss_mib": 352.703,
+        "saved_parameter_records": 100000,
+        "verdict": "UNSAFE_RESUME"
+      },
+      "passed": true,
+      "threshold": "parameter_records=100000, elapsed_seconds<=10, additional_rss_mib<=512"
+    }
+  ],
+  "evidence_sha256": {
+    "reports/accuracy.json": "987361eb4747b6a239f553a9f64cd43a83a081ce89762c4200337bc5ec6a1465",
+    "reports/benchmark.json": "2d2c09cf8270061fb8ebadd0aec478cb5decb472f1f3dce9649c9deeb4a1b181",
+    "reports/cases.json": "e628fdfe128b07c069a259fc9dd2098ec7ed8df805a8a74ced1e8fddd08db28f",
+    "reports/repair.json": "6757bfa27d1cf70092cd3da1debe3ac94dbb9324f114e89e770e0e643e5dba80",
+    "reports/reproduction.json": "6a94b4fc033a9ec8a3a27893d4af3752e5a982aef40c63d30e24c544b75bd6ac"
+  },
+  "gate_passed": true,
+  "kill_criteria": [
+    {
+      "description": "pinned reproduction fails",
+      "id": "K1",
+      "observed": {
+        "s1_passed": true,
+        "successful_loads_with_incorrect_raw_slot_ownership": 2,
+        "verified_pins": [
+          "2.10.0+cpu",
+          "2.9.1+cpu"
+        ]
+      },
+      "triggered": false
+    },
+    {
+      "description": "any ambiguous case auto-repaired",
+      "id": "K2",
+      "observed": {
+        "accuracy_ambiguous_checked": 60,
+        "accuracy_auto_repaired": 0,
+        "ambiguous_auto_repaired": 0,
+        "repair_ambiguous_checked": 60,
+        "repair_auto_repaired": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "any repair misassigns a slot",
+      "id": "K3",
+      "observed": {
+        "details_misassigned": 0,
+        "native_load_failures": 0,
+        "repairs_with_misassigned_slots": 0,
+        "reported_misassigned": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "thresholds missed",
+      "id": "K4",
+      "observed": {
+        "all_success_passed": true,
+        "failed_criteria": []
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "schema_version": 1
+}

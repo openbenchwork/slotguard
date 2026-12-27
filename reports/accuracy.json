@@ -1,0 +1,3643 @@
+{
+  "ambiguous_abstained": 60,
+  "ambiguous_auto_repaired": 0,
+  "by_optimizer": {
+    "Adam": {
+      "ambiguous_abstained": 20,
+      "safe_flagged": 0,
+      "unsafe_detected": 60
+    },
+    "AdamW": {
+      "ambiguous_abstained": 20,
+      "safe_flagged": 0,
+      "unsafe_detected": 60
+    },
+    "SGD": {
+      "ambiguous_abstained": 20,
+      "safe_flagged": 0,
+      "unsafe_detected": 60
+    }
+  },
+  "cases": [
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_001",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 10,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_002",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_003",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_004",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_005",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_006",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_007",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_008",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_009",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_010",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_011",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_012",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_013",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_014",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_015",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_016",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_017",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_018",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_019",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 10,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_020",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_021",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_022",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_023",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_024",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_025",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 13,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_026",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_027",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_028",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_029",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_030",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 13,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_031",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_032",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_033",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 10,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_034",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 12,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_035",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_036",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_037",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_038",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_039",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_040",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_041",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_042",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_043",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 10,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_044",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_045",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_046",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_047",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 10,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_048",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_049",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_050",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_051",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_052",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_053",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_054",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_055",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_056",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_057",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_058",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_059",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_unsafe_060",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "Adam",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_001",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_002",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_003",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_004",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_005",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_006",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_007",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_008",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_009",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_010",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_011",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_012",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_013",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_014",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_015",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_016",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_017",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_018",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_019",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_020",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_021",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_022",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_023",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_024",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_025",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_026",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_027",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_028",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_029",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_030",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_031",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_032",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_033",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_034",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_035",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_036",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_037",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_038",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_039",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_safe_040",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_001",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_002",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_003",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_004",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_005",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_006",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_007",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_008",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_009",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_010",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_011",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_012",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_013",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_014",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_015",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_016",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_017",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_018",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_019",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adam_ambiguous_020",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "Adam",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_001",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_002",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_003",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_004",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_005",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_006",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 10,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_007",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_008",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_009",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_010",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 10,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_011",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_012",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_013",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_014",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_015",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_016",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 10,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_017",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_018",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_019",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_020",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 10,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_021",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_022",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_023",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_024",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_025",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 12,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_026",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_027",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 13,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_028",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_029",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 12,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_030",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 10,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_031",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_032",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_033",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_034",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_035",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_036",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 12,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_037",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_038",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_039",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_040",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_041",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_042",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_043",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_044",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_045",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_046",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_047",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_048",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_049",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_050",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_051",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_052",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_053",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_054",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_055",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_056",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_057",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_058",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_059",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_unsafe_060",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "AdamW",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_001",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_002",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_003",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_004",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_005",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_006",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_007",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_008",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_009",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_010",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_011",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_012",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_013",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_014",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_015",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_016",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_017",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_018",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_019",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_020",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_021",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_022",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_023",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_024",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_025",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_026",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_027",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_028",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_029",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_030",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_031",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_032",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_033",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_034",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_035",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_036",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_037",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_038",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_039",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_safe_040",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_001",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_002",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_003",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_004",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_005",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_006",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_007",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_008",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_009",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_010",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_011",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_012",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_013",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_014",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_015",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_016",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_017",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_018",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_019",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "adamw_ambiguous_020",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "AdamW",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_001",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_002",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_003",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_004",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_005",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_006",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_007",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_008",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_009",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_010",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_011",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_012",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_013",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_014",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_015",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_016",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_017",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_018",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_019",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_020",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_021",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_022",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_023",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_024",
+      "category": "same_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_025",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_026",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 10,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_027",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_028",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_029",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_030",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_031",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_032",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 11,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_033",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_034",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 8,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_035",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_036",
+      "category": "mixed_shape_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 12,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_037",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_038",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_039",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_040",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_041",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_042",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 6,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_043",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_044",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_045",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_046",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 4,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_047",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 9,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_048",
+      "category": "declared_rename_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_049",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_050",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_051",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_052",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_053",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_054",
+      "category": "group_reconstruction",
+      "label": "unsafe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_055",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_056",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_057",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_058",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_059",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 5,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_unsafe_060",
+      "category": "group_reconstruction_reorder",
+      "label": "unsafe",
+      "misassigned_slot_count": 7,
+      "optimizer": "SGD",
+      "plan_status": "repair",
+      "verdict": "UNSAFE_RESUME"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_001",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_002",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_003",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_004",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_005",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_006",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_007",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_008",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_009",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_010",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_011",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_012",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_013",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_014",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_015",
+      "category": "unchanged",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_016",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_017",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_018",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_019",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_020",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_021",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_022",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_023",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_024",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_025",
+      "category": "declared_rename",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_026",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_027",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_028",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_029",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_030",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_031",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_032",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_033",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_034",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_035",
+      "category": "alias_preserved",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_036",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_037",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_038",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_039",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_safe_040",
+      "category": "hyperparams_only",
+      "label": "safe",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "no_action",
+      "verdict": "SAFE"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_001",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_002",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_003",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_004",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_005",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_006",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_007",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_008",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_009",
+      "category": "undeclared_rename",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_010",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_011",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_012",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_013",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_014",
+      "category": "alias_conflict",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_015",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_016",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_017",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_018",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_019",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    },
+    {
+      "auto_repaired": false,
+      "case_id": "sgd_ambiguous_020",
+      "category": "unmatched_member",
+      "label": "ambiguous",
+      "misassigned_slot_count": 0,
+      "optimizer": "SGD",
+      "plan_status": "abstained",
+      "verdict": "AMBIGUOUS"
+    }
+  ],
+  "confusion_matrix": {
+    "ambiguous": {
+      "AMBIGUOUS": 60
+    },
+    "safe": {
+      "SAFE": 120
+    },
+    "unsafe": {
+      "UNSAFE_RESUME": 180
+    }
+  },
+  "input": "reports/cases.json",
+  "input_cases_sha256": "e628fdfe128b07c069a259fc9dd2098ec7ed8df805a8a74ced1e8fddd08db28f",
+  "safe_correct": 120,
+  "safe_flagged": 0,
+  "schema_version": 1,
+  "total_cases": 360,
+  "unsafe_detected": 180,
+  "unsafe_missed": 0,
+  "unsafe_plan_available": 180
+}

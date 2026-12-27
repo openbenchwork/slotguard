@@ -1,0 +1,23 @@
+{
+  "additional_rss_mib": 337.18,
+  "baseline_rss_mib": 15.523,
+  "elapsed_seconds": 0.912049,
+  "input": {
+    "proposed_bytes": 55956300,
+    "proposed_file": ".runtime/benchmark/proposed.json",
+    "proposed_sha256": "1a9d21dcac35d6718e8dd8df5fee7d4a64393aa9b0848ba59d6c76d6491a2c8a",
+    "saved_bytes": 55856300,
+    "saved_file": ".runtime/benchmark/saved.json",
+    "saved_sha256": "64c83a68ab7ba6c4d503518d6257f2f867ae1e7ebb4025307bc3f7ead483d17a"
+  },
+  "misassigned_slot_count": 4,
+  "parameter_records": 100000,
+  "peak_rss_mib": 352.703,
+  "process_wall_seconds": 1.001202,
+  "python_version": "3.12.13",
+  "report_json_bytes": 2028,
+  "saved_parameter_records": 100000,
+  "schema_version": 1,
+  "slotguard_version": "0.1.0",
+  "verdict": "UNSAFE_RESUME"
+}

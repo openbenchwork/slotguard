@@ -1,0 +1,182 @@
+{
+  "issue": "https://github.com/pytorch/pytorch/issues/198694",
+  "pinned_releases": [
+    "2.9.1+cpu",
+    "2.10.0+cpu"
+  ],
+  "pins_with_verified_wrong_ownership": [
+    "2.10.0+cpu",
+    "2.9.1+cpu"
+  ],
+  "results": [
+    {
+      "incorrect_raw_slot_ownership_slots": 4,
+      "issue": "pytorch/pytorch#198694",
+      "load_error": null,
+      "load_succeeded": true,
+      "mechanism": "native Optimizer.load_state_dict zips saved and current flattened parameter groups by position; same-shaped parameters reordered by a model refactor receive another parameter's optimizer state without error",
+      "model_state_load_ok": true,
+      "pin": "2.9.1+cpu",
+      "pin_verified": true,
+      "proposed_optimizer_order": [
+        "block_b.weight",
+        "block_b.bias",
+        "block_a.weight",
+        "block_a.bias"
+      ],
+      "python_version": "3.12.13",
+      "raw_slots": [
+        {
+          "current_owner_in_proposed_optimizer": "block_b.weight",
+          "loaded_state_belongs_to": "block_a.weight",
+          "raw_ownership_correct": false,
+          "saved_owner_at_slot": "block_a.weight",
+          "slot": 0,
+          "state_keys": [
+            "exp_avg",
+            "exp_avg_sq",
+            "step"
+          ]
+        },
+        {
+          "current_owner_in_proposed_optimizer": "block_b.bias",
+          "loaded_state_belongs_to": "block_a.bias",
+          "raw_ownership_correct": false,
+          "saved_owner_at_slot": "block_a.bias",
+          "slot": 1,
+          "state_keys": [
+            "exp_avg",
+            "exp_avg_sq",
+            "step"
+          ]
+        },
+        {
+          "current_owner_in_proposed_optimizer": "block_a.weight",
+          "loaded_state_belongs_to": "block_b.weight",
+          "raw_ownership_correct": false,
+          "saved_owner_at_slot": "block_b.weight",
+          "slot": 2,
+          "state_keys": [
+            "exp_avg",
+            "exp_avg_sq",
+            "step"
+          ]
+        },
+        {
+          "current_owner_in_proposed_optimizer": "block_a.bias",
+          "loaded_state_belongs_to": "block_b.bias",
+          "raw_ownership_correct": false,
+          "saved_owner_at_slot": "block_b.bias",
+          "slot": 3,
+          "state_keys": [
+            "exp_avg",
+            "exp_avg_sq",
+            "step"
+          ]
+        }
+      ],
+      "saved_optimizer_order": [
+        "block_a.weight",
+        "block_a.bias",
+        "block_b.weight",
+        "block_b.bias"
+      ],
+      "saved_state_keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_restored_after_load": true,
+      "successful_load_with_incorrect_raw_slot_ownership": true,
+      "torch_num_threads": 1,
+      "torch_version": "2.9.1+cpu"
+    },
+    {
+      "incorrect_raw_slot_ownership_slots": 4,
+      "issue": "pytorch/pytorch#198694",
+      "load_error": null,
+      "load_succeeded": true,
+      "mechanism": "native Optimizer.load_state_dict zips saved and current flattened parameter groups by position; same-shaped parameters reordered by a model refactor receive another parameter's optimizer state without error",
+      "model_state_load_ok": true,
+      "pin": "2.10.0+cpu",
+      "pin_verified": true,
+      "proposed_optimizer_order": [
+        "block_b.weight",
+        "block_b.bias",
+        "block_a.weight",
+        "block_a.bias"
+      ],
+      "python_version": "3.12.13",
+      "raw_slots": [
+        {
+          "current_owner_in_proposed_optimizer": "block_b.weight",
+          "loaded_state_belongs_to": "block_a.weight",
+          "raw_ownership_correct": false,
+          "saved_owner_at_slot": "block_a.weight",
+          "slot": 0,
+          "state_keys": [
+            "exp_avg",
+            "exp_avg_sq",
+            "step"
+          ]
+        },
+        {
+          "current_owner_in_proposed_optimizer": "block_b.bias",
+          "loaded_state_belongs_to": "block_a.bias",
+          "raw_ownership_correct": false,
+          "saved_owner_at_slot": "block_a.bias",
+          "slot": 1,
+          "state_keys": [
+            "exp_avg",
+            "exp_avg_sq",
+            "step"
+          ]
+        },
+        {
+          "current_owner_in_proposed_optimizer": "block_a.weight",
+          "loaded_state_belongs_to": "block_b.weight",
+          "raw_ownership_correct": false,
+          "saved_owner_at_slot": "block_b.weight",
+          "slot": 2,
+          "state_keys": [
+            "exp_avg",
+            "exp_avg_sq",
+            "step"
+          ]
+        },
+        {
+          "current_owner_in_proposed_optimizer": "block_a.bias",
+          "loaded_state_belongs_to": "block_b.bias",
+          "raw_ownership_correct": false,
+          "saved_owner_at_slot": "block_b.bias",
+          "slot": 3,
+          "state_keys": [
+            "exp_avg",
+            "exp_avg_sq",
+            "step"
+          ]
+        }
+      ],
+      "saved_optimizer_order": [
+        "block_a.weight",
+        "block_a.bias",
+        "block_b.weight",
+        "block_b.bias"
+      ],
+      "saved_state_keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_restored_after_load": true,
+      "successful_load_with_incorrect_raw_slot_ownership": true,
+      "torch_num_threads": 1,
+      "torch_version": "2.10.0+cpu"
+    }
+  ],
+  "schema_version": 1,
+  "successful_loads": 2,
+  "successful_loads_with_incorrect_raw_slot_ownership": 2
+}

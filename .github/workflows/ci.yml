@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-gate:
+    name: unit tests, lint, gate check, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          cache-dependency-glob: "uv.lock"
+      - run: uv python install 3.12
+      - run: uv sync --frozen
+      - run: uv run ruff check .
+      - run: uv run pytest -m "not live"
+      - run: uv run python experiments/generate_cases.py
+      - run: git diff --exit-code reports/cases.json
+      - run: uv run python experiments/check_gate.py
+      - run: git diff --exit-code reports/gate.json
+      - run: uv build
+
+  live-torch:
+    name: live PyTorch tests and two-release reproduction
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          cache-dependency-glob: "uv.lock"
+      - run: uv python install 3.12
+      - run: uv sync --frozen
+      - run: uv run pytest
+      - name: Reproduce #198694 mechanism on torch 2.9.1+cpu and 2.10.0+cpu
+        run: uv run python experiments/reproduce_198694.py --out .runtime/ci-reproduction.json
